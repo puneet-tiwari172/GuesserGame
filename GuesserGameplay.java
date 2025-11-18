@@ -80,10 +80,20 @@ class Umpair{
 
 
 public class GuesserGameplay {
-public static void main(String[] args) {	
+public static void main(String[] args) {
+	
+	Scanner sc=new Scanner(System.in);
+	while(true) {
+	System.out.println(".......Game is start .......");
 	Umpair um=new Umpair();
 	um.CollectGuesser();
 	um.Collectplayer();
 	um.Compare();
+	System.out.println("If you game continue press  y ortherwise  n : ");
+	char ch=sc.next().charAt(0);
+	if(ch=='N'||ch=='n')break;
+	
 }
+	System.out.println(".......Game is end .......");
+	}
 }
